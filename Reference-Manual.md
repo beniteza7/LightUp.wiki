@@ -12,6 +12,10 @@ Computer running Ubuntu
 
 Arduino Mega2560
 
+Arduino cable
+
+Adafruit 12 RGB LED Neopixel Ring
+
 The LightUp-master folder must be in the home directory
 
 # Code
