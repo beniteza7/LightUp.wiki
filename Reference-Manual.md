@@ -1,13 +1,17 @@
 # What's included
 
 LightUpApp.py (executes the code)
+
 Premade LightUp code
+
 NeoPixel Library
 
 # Requirements
 
 Computer running Ubuntu
+
 Arduino Mega2560
+
 The LightUp-master folder must be in the home directory
 
 # Code
