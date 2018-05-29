@@ -4,7 +4,7 @@
 
 ## Module Interactions:
 
-In LightUp.py is the where the lexer and parser are located. In this module the file is passed through the lexer to see if there are any errors, and is then sent to the parser which checks if there is already a file that has been previously translated and deletes it if there is. Afterwards it calls the module CodeGenerator.py to translate the original file, upload the translated code to the Arduino, and create an “ino” file with the translated code. 
+Inside LightUp.py the lexer and parser are located. In this module the file is passed through the lexer to see if there are any errors. It's then sent to the parser which checks if there is already a file that has been previously translated and deletes it if there is. Afterwards, it calls the module CodeGenerator.py to translate the original file, create an “ino” file with the translated code, and upload the translated code to the Arduino. 
 
 ## Software Development Environment:
 
@@ -14,7 +14,7 @@ GitHub: Web-based version control repository used to easily access and modify th
 
 PLY (Python Lex-Yacc): Parsing tool written in Python. It implements two modules called Lex and Yacc which provide a lexical analyzer and create a parser, respectively.
 
-Arduino:  Integrated Development Environment used for developing applications using the Arduino language.
+Arduino IDE:  Integrated Development Environment used for developing applications using the Arduino language. It was used to verify if the "ino" file was created correctly and if it was able to be uploaded to the Arduino.
 
 ## Test Methodology:
 
